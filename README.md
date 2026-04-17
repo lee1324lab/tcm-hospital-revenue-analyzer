@@ -1,17 +1,68 @@
-# tcm-hospital-revenue-analyzer
+# 中医综合医院科室收入分析 Skill
 
-Claude Code skill for analyzing TCM hospital department revenue data from Excel/CSV, with focus on growth/decline diagnosis, outpatient vs inpatient structure, TCM特色指标, and executive reporting.
+这是一个面向 Claude Code 的 skill，用于分析中医综合医院科室收入数据，识别增长引擎与风险下滑科室，完成门诊住院结构分析、中医特色指标评估，并输出可执行的经营分析结论。
 
-## Included
+## 适用场景
 
-- `SKILL.md` — the skill definition
+适合以下需求：
 
-## Install
+- 分析中医医院各科室收入变化
+- 对比两个时段的收入表现，如 2026 年 1-3 月 vs 2025 年 1-3 月
+- 识别增长科室、下滑科室、异常波动科室
+- 分析门诊与住院收入结构变化
+- 评估中医特色指标，如中药饮片、中医服务项目、特色科室集群
+- 生成适合院领导汇报的经营分析结论与行动建议
 
-Copy this skill folder into your Claude Code skills directory, for example:
+## 仓库内容
 
-- Windows: `~/.claude/skills/tcm-hospital-revenue-analyzer/`
+- `SKILL.md`：skill 定义文件
+- `README.md`：仓库中文说明
 
-## Usage
+## 安装方式
 
-Use this skill when analyzing TCM hospital department revenue data and generating hospital management reports.
+将本仓库中的 skill 文件放入 Claude Code 的 skills 目录，例如：
+
+- Windows：`~/.claude/skills/tcm-hospital-revenue-analyzer/`
+
+如果你是维护者，也可以直接克隆本仓库后按需复制 `SKILL.md`。
+
+## 使用说明
+
+当你需要分析中医医院科室收入、门诊住院结构或中医特色经营指标时，使用这个 skill。
+
+典型请求示例：
+
+- 帮我分析这份中医医院 2025 和 2026 年 1-3 月各科室收入
+- 看看哪些科室增长、哪些科室下滑
+- 按院长汇报口径输出门诊住院结构和中医特色分析
+
+## 输入数据建议
+
+至少建议提供以下字段：
+
+- 统计期间或统计月份
+- 科室层级（一级科室、二级科室）
+- 科室名称
+- 科室属性（门诊 / 住院 / 混合）
+- 收入金额
+
+如需做更深入分析，建议补充：
+
+- 门诊人次、出院人次
+- 药品收入、中药饮片收入
+- 中医医疗服务项目收入
+- 科室重组、病区调整、专家变动、设备投用等背景信息
+
+## 输出重点
+
+该 skill 会优先关注：
+
+- 一级科室收入规模与增长分类
+- 二级科室异常值和内部差异
+- 门诊 vs 住院结构变化
+- 中医特色科室与中医服务项目表现
+- 典型案例分析与短中长期行动建议
+
+## 仓库地址
+
+- GitHub：`https://github.com/lee1324lab/tcm-hospital-revenue-analyzer`
